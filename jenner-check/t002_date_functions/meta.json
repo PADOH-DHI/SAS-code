@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_date_functions",
+  "source_file": "sas/functions/date.sas",
+  "source_blob_sha": "a20ade25eea9171bf2bec631105e1619bd288e7a",
+  "source_commit": "b018d2d9ba36bdb1e39028e35fa632afebc6419c",
+  "notes": "Exercises validate_date, mdy_carryover, and pick_bounded_date (PROC FCMP date package) taken verbatim from sas/functions/date.sas, called against small inline values mirroring tests/test_functions_date.sas. pick_bounded_date's random-candidate-selection branch was made deterministic (pick the first valid candidate instead of drawing via randsequence) so the bundle's captured output is reproducible run-to-run; the date-arithmetic logic itself is unchanged. impute_date_sequence (also in this source file) was left out because it calls sortn_dynamic from array.sas, which is not exercised in this bundle (see t001's notes)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_utility_functions",
+  "source_file": "sas/functions/utility.sas",
+  "source_blob_sha": "e1c2f05e0e95a6656d21a8ba061084fa0f5fb916",
+  "source_commit": "b018d2d9ba36bdb1e39028e35fa632afebc6419c",
+  "notes": "Exercises capitalize_first, randsequence, basename, and dirname (PROC FCMP utility package) taken verbatim from sas/functions/utility.sas, called against small inline values mirroring tests/test_functions_utility.sas (including seeding the random stream via streaminit(8118), the same idiom the source repo's own test uses, for reproducible draws). pad_beginning (also defined in this source file) was left out of the demonstrated calls because it depends on LENGTHM returning a fixed-length variable's declared storage length, which does not work correctly against the live Jenner API; the function definition itself is not included in this bundle to avoid shipping a call that silently no-ops."
+}

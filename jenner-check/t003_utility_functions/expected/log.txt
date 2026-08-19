@@ -1,0 +1,38 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FCMP outlib=Work.Functions.Utility
+
+NOTE: Subroutine capitalize_first stored to Work.Functions.Utility.
+NOTE: Function randsequence stored to Work.Functions.Utility.
+NOTE: Function basename stored to Work.Functions.Utility.
+NOTE: Function dirname stored to Work.Functions.Utility.
+NOTE: Option CMPLIB changed to WORK.FUNCTIONS.
+NOTE: DATA check_strings
+
+sentence=Non-empty string
+sentence=...Ellipses
+sentence=Not changed at all
+
+NOTE: Wrote check_strings (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA check_paths
+
+
+NOTE: Wrote check_paths (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=check_paths
+
+NOTE: PROC PRINT completed: 2 observations printed, 3 variables
+NOTE: DATA check_randsequence
+
+
+NOTE: Wrote check_randsequence (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=check_randsequence
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

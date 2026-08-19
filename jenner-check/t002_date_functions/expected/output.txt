@@ -1,0 +1,27 @@
+
+               The FCMP Procedure
+
+  Output Library: Work.Functions.Date
+  User-defined Function: validate_date
+  User-defined Function: mdy_carryover
+  User-defined Function: pick_bounded_date
+
+                                                  validate_date checks
+
+             label  result
+valid_dec31_2000         1
+invalid_feb30_2000       0
+invalid_month_13         0
+
+                             mdy_carryover checks (expect 01DEC1984, 01MAR2000, 01JAN1988)
+
+      label  result_date
+nov_31_1984  01DEC1984
+feb_30_2000  01MAR2000
+dec_32_1987  01JAN1988
+
+                                                pick_bounded_date checks
+
+full_date  bounded_pick  missing_lower
+15JUN2020  01JAN2020                 .
+

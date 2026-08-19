@@ -1,0 +1,22 @@
+
+               The FCMP Procedure
+
+  Output Library: Work.Functions.Utility
+  User-defined Function: identicaln
+  User-defined Function: identicalc
+  User-defined Function: reducen
+  User-defined Function: reducec
+
+                                             identicaln / identicalc checks
+
+      label  result
+numeric_eq        1
+numeric_neq       0
+char_eq           1
+char_neq          0
+
+                                        reducen / reducec check (sum=59, mod=1)
+
+sum_result  mod_result                             carray_result
+        59           1  Nathanwrotethis
+

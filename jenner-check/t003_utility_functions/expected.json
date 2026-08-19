@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T04:43:00Z",
+  "_captured_run_id": "r_637c89819a164c8b8108875d70f357cc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Subroutine capitalize_first stored to Work.Functions.Utility.",
+    "NOTE: Function randsequence stored to Work.Functions.Utility.",
+    "NOTE: Function basename stored to Work.Functions.Utility.",
+    "NOTE: Function dirname stored to Work.Functions.Utility.",
+    "NOTE: Wrote check_randsequence (5 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

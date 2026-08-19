@@ -1,0 +1,24 @@
+
+               The FCMP Procedure
+
+  Output Library: Work.Functions.Utility
+  User-defined Subroutine: capitalize_first
+  User-defined Function: randsequence
+  User-defined Function: basename
+  User-defined Function: dirname
+
+                                               basename / dirname checks
+
+                                   inpath                                                                                                                                                                                                                                                                  base                                                                                                                                                                                                                                                                   dir
+C:/users/username/documents/readfruit.sas  readfruit.sas                                                                                                                                                                                                                                                         C:/users/username/documents
+This\is\totally fake\but hey.txt           but hey.txt                                                                                                                                                                                                                                                           This\is\totally fake
+
+                                  randsequence checks (all draws should be in [1,100])
+
+i  draw  in_range
+1    90         1
+2    33         1
+3    11         1
+4    77         1
+5    64         1
+
