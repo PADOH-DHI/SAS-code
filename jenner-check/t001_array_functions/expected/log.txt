@@ -1,0 +1,28 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FCMP outlib=Work.Functions.Utility
+
+NOTE: Function identicaln stored to Work.Functions.Utility.
+NOTE: Function identicalc stored to Work.Functions.Utility.
+NOTE: Function reducen stored to Work.Functions.Utility.
+NOTE: Function reducec stored to Work.Functions.Utility.
+NOTE: Option CMPLIB changed to WORK.FUNCTIONS.
+NOTE: DATA check_identical
+
+
+NOTE: Wrote check_identical (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=check_identical
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables
+NOTE: DATA check_reduce
+
+
+NOTE: Wrote check_reduce (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.03 seconds
+  cpu   0.03 seconds
+NOTE: PROC PRINT data=check_reduce
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_array_functions",
+  "source_file": "sas/functions/array.sas",
+  "source_blob_sha": "60e901202c99b53f3bc6015497871fb1b119163e",
+  "source_commit": "b018d2d9ba36bdb1e39028e35fa632afebc6419c",
+  "notes": "Exercises identicaln, identicalc, reducen, reducec (PROC FCMP array package) taken verbatim from sas/functions/array.sas, called against small inline arrays mirroring tests/test_functions_array.sas. sortn_dynamic (also defined in this source file) was dropped from this bundle because it relies on a hash-object find/replace idiom that does not work correctly against the live Jenner API; reducec's binary-function argument was changed from a custom FCMP function (not present anywhere in this bundle) to the built-in CATS, matching the pattern the source repo's own tests already use with reducen (passing built-in function names like sum/mod)."
+}
